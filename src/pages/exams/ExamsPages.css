@@ -1,0 +1,67 @@
+.exams-tabs {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 0.5rem;
+}
+
+.tab-btn {
+  background: none;
+  border: none;
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 0.375rem;
+  transition: all 0.2s;
+}
+
+.tab-btn.active {
+  background-color: #3b82f6;
+  color: white;
+}
+
+.tab-btn:hover:not(.active) {
+  background-color: #f1f5f9;
+}
+
+.marks-table, .results-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+.marks-table th, .results-table th,
+.marks-table td, .results-table td {
+  border: 1px solid #e2e8f0;
+  padding: 0.5rem;
+  text-align: left;
+}
+
+.marks-input {
+  width: 80px;
+  padding: 0.25rem;
+}
+
+.exam-select {
+  padding: 0.5rem;
+  margin-bottom: 1rem;
+  min-width: 250px;
+}
+
+.summary-stats {
+  display: flex;
+  gap: 2rem;
+  margin: 1rem 0;
+  padding: 1rem;
+  background: #f8fafc;
+  border-radius: 0.5rem;
+}
+
+.summary-stats div {
+  font-weight: bold;
+}
+
+.chart-container {
+  margin-top: 1rem;
+}

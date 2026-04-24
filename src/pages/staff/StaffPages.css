@@ -1,0 +1,30 @@
+.staff-page {
+  animation: fadeIn 0.5s ease-out;
+  padding: var(--spacing-lg);
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.staff-summary {
+  margin-bottom: var(--spacing-xl);
+}
+
+.staff-info .info-row {
+  display: flex;
+  padding: var(--spacing-sm) 0;
+  border-bottom: 1px solid var(--gray-light);
+}
+
+.staff-info .info-row strong {
+  width: 150px;
+  flex-shrink: 0;
+}
+
+@media (max-width: 768px) {
+  .staff-info .info-row {
+    flex-direction: column;
+  }
+  .staff-info .info-row strong {
+    width: auto;
+  }
+}

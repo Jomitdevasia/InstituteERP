@@ -1,0 +1,209 @@
+/* ===== Fees Pages ===== */
+.fees-page {
+  animation: fadeIn 0.5s ease-out;
+  padding: var(--spacing-lg);
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* Header */
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: var(--spacing-xl);
+  flex-wrap: wrap;
+  gap: var(--spacing-md);
+}
+
+.page-header h1 {
+  margin: 0;
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.page-header p {
+  margin: 0.25rem 0 0;
+  color: #64748b;
+  font-size: 0.875rem;
+}
+
+/* Fee summary cards */
+.fee-summary {
+  margin-bottom: var(--spacing-xl);
+}
+
+.summary-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: var(--spacing-lg);
+}
+
+.summary-stat {
+  text-align: center;
+  padding: var(--spacing-md);
+  background: var(--bg-light, #F1F5F9);
+  border-radius: var(--radius-md);
+}
+
+.stat-label {
+  display: block;
+  font-size: 0.875rem;
+  color: var(--gray-dark);
+  margin-bottom: var(--spacing-xs);
+}
+
+.stat-value {
+  display: block;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--primary-gold);
+}
+
+/* Table styles (reuse from other modules) */
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+}
+
+.data-table th {
+  text-align: left;
+  padding: 1rem 0.75rem;
+  background: #f8fafc;
+  color: #334155;
+  font-weight: 600;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.data-table td {
+  padding: 0.875rem 0.75rem;
+  border-bottom: 1px solid #f1f5f9;
+  vertical-align: middle;
+}
+
+.data-table tbody tr:hover {
+  background: #f8fafc;
+  cursor: pointer;
+}
+
+/* Fee status badges */
+.fee-status {
+  display: inline-block;
+  padding: 0.25rem 0.5rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+.fee-status.paid {
+  background: #d1fae5;
+  color: #065f46;
+}
+.fee-status.partial {
+  background: #fef3c7;
+  color: #92400e;
+}
+.fee-status.unpaid {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+/* Action buttons */
+.action-buttons {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.action-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  padding: 0.25rem;
+  transition: transform 0.2s, background 0.2s;
+  border-radius: 6px;
+}
+
+.action-btn:hover {
+  transform: scale(1.05);
+}
+
+.action-btn.pay-btn {
+  background: #3b82f6;
+  color: white;
+  padding: 0.25rem 0.5rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.action-btn.view-btn {
+  color: #3b82f6;
+}
+.action-btn.view-btn:hover {
+  background: #eff6ff;
+}
+
+/* WhatsApp & Email buttons */
+.action-btn.whatsapp-btn {
+  color: #25D366;
+}
+.action-btn.whatsapp-btn:hover {
+  background: #e8f5e9;
+}
+
+.action-btn.email-btn {
+  color: #D44638;
+}
+.action-btn.email-btn:hover {
+  background: #fdecea;
+}
+
+/* Pagination (if needed) */
+.pagination-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: var(--spacing-lg);
+  padding-top: var(--spacing-lg);
+  border-top: 1px solid #e2e8f0;
+  font-size: 0.875rem;
+}
+
+.pagination-info {
+  color: #64748b;
+}
+
+.pagination-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.page-number {
+  font-weight: 500;
+  color: #1e293b;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .fees-page {
+    padding: var(--spacing-md);
+  }
+  .page-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .summary-stats {
+    grid-template-columns: 1fr;
+  }
+  .data-table th,
+  .data-table td {
+    padding: 0.75rem 0.5rem;
+  }
+  .pagination-section {
+    flex-direction: column;
+    gap: var(--spacing-md);
+  }
+}

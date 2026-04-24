@@ -1,0 +1,74 @@
+:root {
+  /* ===== Primary & Accent Colors ===== */
+  --primary-gold: #2563eb;           /* modern blue – main accent */
+  --primary-gold-light: #60a5fa;
+  --primary-gold-dark: #1d4ed8;
+  
+  --secondary-crimson: #1e293b;      /* dark slate – headings, text */
+  --secondary-crimson-light: #334155;
+  --secondary-crimson-dark: #0f172a;
+  
+  /* Additional colors (kept for compatibility, but set to neutrals) */
+  --purple-royal: #3b82f6;
+  --purple-lavender: #eff6ff;
+  --blue-marian: #3b82f6;
+  --blue-sky: #e0f2fe;
+  --brown-wood: #64748b;
+  --brown-tan: #94a3b8;
+  --green-olive: #475569;
+  --green-pastoral: #334155;
+  
+  /* ===== Background & Surfaces ===== */
+  --white-pure: #ffffff;
+  --gray-light: #f8fafc;
+  --gray-medium: #e2e8f0;
+  --gray-dark: #64748b;
+  --black-soft: #1e293b;
+  
+  /* ===== Gradients ===== */
+  --gradient-gold: linear-gradient(135deg, var(--primary-gold) 0%, var(--primary-gold-dark) 100%);
+  --gradient-crimson: linear-gradient(135deg, var(--secondary-crimson) 0%, var(--secondary-crimson-dark) 100%);
+  --gradient-royal: linear-gradient(135deg, var(--purple-royal) 0%, var(--blue-marian) 100%);
+  --gradient-church: linear-gradient(135deg, #475569 0%, #2563eb 100%);
+  
+  /* ===== Spacing ===== */
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+  --spacing-2xl: 3rem;
+  --spacing-3xl: 4rem;
+  
+  /* ===== Typography ===== */
+  --font-heading: 'Inter', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  
+  /* ===== Border Radius ===== */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+  --radius-full: 9999px;
+  
+  /* ===== Shadows ===== */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+  --shadow-church: 0 4px 20px rgba(0, 0, 0, 0.08);
+  
+  /* ===== Transitions ===== */
+  --transition-fast: 150ms;
+  --transition-normal: 300ms;
+  --transition-slow: 500ms;
+}
+
+/* Dark Mode Support (optional) */
+[data-theme="dark"] {
+  --white-pure: #0f172a;
+  --gray-light: #1e293b;
+  --gray-medium: #334155;
+  --gray-dark: #94a3b8;
+  --black-soft: #f1f5f9;
+}

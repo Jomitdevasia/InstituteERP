@@ -1,0 +1,204 @@
+/* ===== Communication Pages ===== */
+.communication-page {
+  animation: fadeIn 0.5s ease-out;
+  padding: var(--spacing-lg);
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* Header */
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: var(--spacing-xl);
+  flex-wrap: wrap;
+  gap: var(--spacing-md);
+}
+
+.page-header h1 {
+  margin: 0;
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.page-header p {
+  margin: 0.25rem 0 0;
+  color: #64748b;
+  font-size: 0.875rem;
+}
+
+/* Mode selector (Bulk / Individual) */
+.mode-selector {
+  display: flex;
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-xl);
+  border-bottom: 1px solid var(--gray-medium);
+  padding-bottom: var(--spacing-sm);
+}
+
+.mode-btn {
+  background: none;
+  border: none;
+  padding: var(--spacing-sm) var(--spacing-lg);
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--gray-dark);
+  cursor: pointer;
+  transition: all 0.2s;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+.mode-btn.active {
+  color: var(--primary-gold);
+  border-bottom: 2px solid var(--primary-gold);
+}
+
+.mode-btn:hover {
+  color: var(--primary-gold);
+}
+
+/* Filter group (radio buttons) */
+.filter-group {
+  display: flex;
+  gap: var(--spacing-lg);
+  margin-bottom: var(--spacing-lg);
+}
+
+/* Recipients list (bulk) */
+.recipients-list {
+  margin-top: var(--spacing-lg);
+  border-top: 1px solid var(--gray-light);
+  padding-top: var(--spacing-lg);
+}
+
+.select-all {
+  margin-bottom: var(--spacing-md);
+}
+
+.recipients-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: var(--spacing-sm);
+  max-height: 300px;
+  overflow-y: auto;
+  padding: var(--spacing-sm);
+  border: 1px solid var(--gray-medium);
+  border-radius: var(--radius-md);
+}
+
+.recipient-item {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-xs);
+  font-size: 0.875rem;
+}
+
+/* Message textarea */
+.message-textarea {
+  width: 100%;
+  padding: var(--spacing-md);
+  border: 1px solid var(--gray-medium);
+  border-radius: var(--radius-md);
+  font-family: inherit;
+  font-size: 0.875rem;
+  resize: vertical;
+}
+
+/* Action buttons (WhatsApp, Email, SMS) */
+.bulk-actions {
+  margin-top: var(--spacing-lg);
+  justify-content: flex-end;
+}
+
+.action-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  padding: 0.25rem;
+  transition: transform 0.2s, background 0.2s;
+  border-radius: 6px;
+}
+
+.action-btn:hover {
+  transform: scale(1.05);
+}
+
+.action-btn.whatsapp-btn,
+.action-btn.email-btn,
+.action-btn.sms-btn {
+  background: none;
+  border: 1px solid var(--gray-medium);
+  padding: var(--spacing-sm) var(--spacing-md);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  font-size: 0.875rem;
+}
+
+.action-btn.whatsapp-btn {
+  color: #25D366;
+}
+.action-btn.email-btn {
+  color: #D44638;
+}
+.action-btn.sms-btn {
+  color: #3b82f6;
+}
+.action-btn.whatsapp-btn:hover,
+.action-btn.email-btn:hover,
+.action-btn.sms-btn:hover {
+  background: var(--gray-light);
+  transform: translateY(-2px);
+}
+
+/* Form group */
+.form-group {
+  margin-bottom: var(--spacing-lg);
+}
+
+.input-label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 500;
+  margin-bottom: var(--spacing-xs);
+  color: var(--gray-700);
+}
+
+.select-field {
+  width: 100%;
+  padding: 0.625rem 0.75rem;
+  border: 1px solid var(--gray-300);
+  border-radius: var(--radius-md);
+  font-size: 0.875rem;
+  background-color: var(--white-pure);
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.select-field:focus {
+  outline: none;
+  border-color: var(--primary-gold);
+  box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.1);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .communication-page {
+    padding: var(--spacing-md);
+  }
+  .page-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .mode-selector {
+    flex-wrap: wrap;
+  }
+  .recipients-grid {
+    grid-template-columns: 1fr;
+  }
+}

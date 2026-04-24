@@ -1,0 +1,84 @@
+/* DashboardPage.css – all headings and welcome info use common colour */
+.dashboard-page {
+  padding: var(--spacing-lg);
+  animation: fadeIn 0.5s ease-out;
+}
+
+/* Define the common heading colour (change this value to your preferred colour) */
+:root {
+  --heading-color: #080b0f; /* dark slate – change to any colour */
+}
+
+/* Apply common colour to all headings and welcome info */
+.dashboard-page h1,
+.dashboard-page h2,
+.dashboard-page h3,
+.dashboard-page .card-title,
+.dashboard-page .welcome-section h1,
+.dashboard-page .dashboard-date,
+.dashboard-page .dashboard-role {
+  color: var(--heading-color);
+}
+
+.welcome-section h1 {
+  margin-bottom: var(--spacing-sm);
+  font-size: 1.75rem;
+}
+
+.dashboard-date {
+  margin: 0;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+.dashboard-role {
+  margin: var(--spacing-xs) 0 0;
+  font-size: 0.85rem;
+  font-weight: 500;
+  opacity: 0.7;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--spacing-xl);
+}
+
+.schedule-card,
+.announcements-card,
+.exams-card,
+.activities-card {
+  height: 100%;
+}
+
+.announcements-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.announcements-list li {
+  padding: var(--spacing-sm) 0;
+  border-bottom: 1px solid var(--gray-light);
+  color: var(--text-secondary);
+}
+
+.announcements-list li:last-child {
+  border-bottom: none;
+}
+
+
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Force all dashboard text to use heading colour (override) */
+.dashboard-page .welcome-section h1,
+.dashboard-page .dashboard-date,
+.dashboard-page .dashboard-role {
+  color: var(--heading-color, #07090d) !important;
+}

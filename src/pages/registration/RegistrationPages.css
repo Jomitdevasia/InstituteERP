@@ -1,0 +1,96 @@
+/* Public registration page */
+.registration-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, var(--gray-light) 0%, var(--white-pure) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-xl);
+}
+
+.registration-container {
+  max-width: 600px;
+  width: 100%;
+}
+
+.registration-header {
+  text-align: center;
+  margin-bottom: var(--spacing-xl);
+}
+
+.institute-icon {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto var(--spacing-lg);
+  background: var(--primary-gold);
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.5rem;
+  color: white;
+}
+
+.success-card {
+  text-align: center;
+  padding: var(--spacing-2xl);
+}
+
+.success-icon {
+  font-size: 4rem;
+  color: var(--secondary-crimson);
+  margin-bottom: var(--spacing-lg);
+}
+
+/* Admin leads pages */
+.leads-page {
+  animation: fadeIn 0.5s ease-out;
+  padding: var(--spacing-lg);
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.leads-summary {
+  margin-bottom: var(--spacing-xl);
+}
+
+.summary-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--spacing-lg);
+}
+
+.lead-details-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing-xl);
+}
+
+.lead-info .info-row {
+  display: flex;
+  padding: var(--spacing-sm) 0;
+  border-bottom: 1px solid var(--gray-medium);
+}
+
+.lead-info .info-row strong {
+  width: 140px;
+  flex-shrink: 0;
+}
+
+.status-update {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}
+
+@media (max-width: 768px) {
+  .summary-stats {
+    grid-template-columns: 1fr;
+  }
+  .lead-details-grid {
+    grid-template-columns: 1fr;
+  }
+  .registration-page {
+    padding: var(--spacing-md);
+  }
+}
